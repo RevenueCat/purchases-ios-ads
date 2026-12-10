@@ -17,7 +17,7 @@ let package = Package(
         .library(name: "RevenueCatAds", targets: ["RevenueCatAds"])
     ],
     dependencies: [
-        .package(url: "https://github.com/RevenueCat/purchases-ios-spm.git", exact: "5.108.0"),
+        .package(url: "https://github.com/RevenueCat/purchases-ios-spm.git", exact: "5.108.1"),
         .package(url: "https://github.com/prebid/prebid-mobile-ios.git", "3.4.1"..<"4.0.0")
     ],
     targets: [
